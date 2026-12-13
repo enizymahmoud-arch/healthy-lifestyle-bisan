@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حياتك الصحية | نمط حياة أفضل</title>
+<style>
+:root{--green:#247a58;--mint:#eaf7ef;--dark:#183b2c;--gold:#f0b84b;--text:#26352d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#f7fbf8;color:var(--text);line-height:1.9}
+header{background:linear-gradient(135deg,#155b40,#3b9b70);color:white;padding:24px 7%;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.logo{font-size:1.45rem;font-weight:bold}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:.95rem}
+.hero{padding:70px 7%;background:linear-gradient(110deg,rgba(12,65,45,.88),rgba(28,119,81,.72)),url('https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1600&q=80');background-color:#2f805d;color:white;text-align:center}
+.hero h1{font-size:clamp(2rem,5vw,3.5rem);margin:0 0 12px}
+.hero p{max-width:720px;margin:0 auto 24px;font-size:1.1rem}
+.button{display:inline-block;background:var(--gold);color:#24352b;padding:10px 24px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:48px 7%}
+.section-title{text-align:center;color:var(--green);font-size:2rem;margin:0 0 8px}
+.intro{text-align:center;max-width:760px;margin:0 auto 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:18px;padding:22px;box-shadow:0 5px 18px #173b2c12;border:1px solid #e5f0e8}
+.icon{font-size:2rem}
+.card h3{color:var(--green);margin:8px 0}
+.tip{background:var(--mint);border-right:5px solid var(--green);padding:18px 22px;border-radius:12px;margin:14px 0}
+.quote{background:#eaf5ee;text-align:center;color:var(--dark);font-size:1.25rem;font-weight:bold}
+footer{background:#173f2e;color:#fff;padding:28px 7%;text-align:center}
+footer p{margin:5px}
+.small{font-size:.9rem;color:#d8eee1}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{justify-content:center}.hero{padding:55px 6%}section{padding:38px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🌿 حياتك الصحية</div>
+  <nav>
+    <a href="#about">عن الموقع</a><a href="#habits">العادات الصحية</a><a href="#tips">نصائح يومية</a><a href="#student">بيانات المشروع</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>صحتك تبدأ من عاداتك</h1>
+  <p>خطوات بسيطة كل يوم تساعدك على بناء نمط حياة صحي ومتوازن؛ فالغذاء المتنوع، والحركة، والنوم الجيد، والاهتمام بالنفس تصنع فرقًا كبيرًا.</p>
+  <a class="button" href="#habits">اكتشفي العادات الصحية</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">مرحبًا بكِ في حياتك الصحية</h2>
+  <p class="intro">هذا الموقع يهدف إلى نشر الوعي بأهمية نمط الحياة الصحي، وتقديم معلومات سهلة وعملية تساعد أفراد المجتمع، وخاصة الطلبة والشباب، على الاهتمام بصحتهم الجسدية والنفسية.</p>
+</section>
+
+<section id="habits" style="background:#f0f8f3">
+  <h2 class="section-title">أركان نمط الحياة الصحي</h2>
+  <p class="intro">اختاري عادات صغيرة ومستمرة، واجعليها جزءًا من يومك.</p>
+  <div class="grid">
+    <article class="card"><div class="icon">🥗</div><h3>التغذية المتوازنة</h3><p>تناولي أطعمة متنوعة تشمل الخضروات والفواكه والحبوب ومصادر البروتين، واحرصي على شرب الماء خلال اليوم.</p></article>
+    <article class="card"><div class="icon">🚶‍♀️</div><h3>النشاط البدني</h3><p>اجعلي الحركة جزءًا من يومك؛ مثل المشي أو اللعب أو ركوب الدراجة أو ممارسة نشاط تحبينه بما يناسبك.</p></article>
+    <article class="card"><div class="icon">🌙</div><h3>النوم والراحة</h3><p>حافظي على وقت نوم منتظم، وابتعدي عن الشاشات قبل النوم، وخذي قسطًا كافيًا من الراحة.</p></article>
+    <article class="card"><div class="icon">🧼</div><h3>النظافة الشخصية</h3><p>اغسلي يديك بانتظام، واهتمي بنظافة الأسنان والجسم والملابس، وحافظي على نظافة المكان المحيط بك.</p></article>
+    <article class="card"><div class="icon">🧠</div><h3>الصحة النفسية</h3><p>خصصي وقتًا للراحة والهوايات، وتحدثي مع شخص تثقين به عند الشعور بالضغط، ووازني بين الدراسة والأنشطة الممتعة.</p></article>
+    <article class="card"><div class="icon">☀️</div><h3>تنظيم الوقت</h3><p>ضعي جدولًا مرنًا يجمع بين الدراسة والراحة والحركة والوقت العائلي، واتركي مساحة للأنشطة التي تسعدك.</p></article>
+  </div>
+</section>
+
+<section id="tips">
+  <h2 class="section-title">نصائح بسيطة ليوم صحي</h2>
+  <div class="tip">💧 ابدئي يومك بشرب الماء، واجعلي زجاجة ماء قريبة منك.</div>
+  <div class="tip">🍎 اختاري وجبات متنوعة، ولا تعتمدي على نوع واحد من الطعام.</div>
+  <div class="tip">🌳 خذي استراحات من الجلوس الطويل وتحركي قليلًا خلال اليوم.</div>
+  <div class="tip">📵 خففي استخدام الأجهزة قبل النوم، وامنحي نفسك وقتًا للهدوء.</div>
+  <div class="tip">💚 تذكري أن العادات الصحية تُبنى بالتدريج، وليس مطلوبًا أن يكون كل يوم مثاليًا.</div>
+</section>
+
+<section class="quote">
+  «الصحة ثروة، والعناية بها استثمار في مستقبل أفضل».
+</section>
+
+<section id="student">
+  <h2 class="section-title">بيانات المشروع</h2>
+  <div class="card" style="max-width:700px;margin:auto;text-align:center">
+    <p><strong>إعداد الطالبة:</strong> بيسان محمود العنزي</p>
+    <p><strong>الصف والشعبة:</strong> عاشر ب</p>
+    <p><strong>المدرسة:</strong> مدرسة حرثا الثانوية الشاملة للبنات</p>
+    <p><strong>بإشراف المعلمة:</strong> لينا مصاروه</p>
+    <p><strong>مديرة المدرسة:</strong> هناء عبيدات</p>
+  </div>
+</section>
+
+<footer>
+  <p>🌿 حياتك الصحية — ابدئي اليوم بخطوة صغيرة</p>
+  <p class="small">مشروع مدرسي عن نمط الحياة الصحي</p>
+</footer>
+</body>
+</html>
